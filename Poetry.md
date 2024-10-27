@@ -6,12 +6,12 @@ Poetry - это инструмент для управления зависим�
 
 # Install
 
-#### Linux, macOS, Windows (WSL)
+**Linux, macOS, WSL**
 ```bash
 curl -sSL https://install.python-poetry.org | python3 -
 ```
 
-#### Windows (Powershell)
+**Windows (Powershell)**
 ```bash
 (Invoke-WebRequest -Uri https://install.python-poetry.org -UseBasicParsing).Content | py -
 ```
@@ -22,12 +22,12 @@ curl -sSL https://install.python-poetry.org | python3 -
 
 ### 1. Нужно добавить `Poetry` в PATH
 
-#### Linux, MacOS, WSL
+**Linux, macOS, WSL**
 ```bash
 $HOME/.local/bin
 ```
 
-#### Windows
+**Windows (Powershell)**
 ```bash
 %APPDATA%\Python\Scripts
 ```
