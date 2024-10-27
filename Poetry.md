@@ -39,5 +39,5 @@ $HOME/.local/bin
 poetry config virtualenvs.in-project true
 ```
 
-# Using guide
+# Usage Guide
 https://python-poetry.org/docs/basic-usage
