@@ -1,6 +1,9 @@
 # Overview
 
-Fish
+## Документация по работе с соединениями
+
+- https://django.fun/docs/sqlalchemy/2.0/core/connections/
+- https://django.fun/docs/sqlalchemy/2.0/core/pooling/
 
 ## Функция `relationship`
 
